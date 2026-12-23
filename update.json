@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.1.3/whale-pet-v1.1.3.apk",
-  "sha256": "0b6d29d41bf4ebc6367426c6db3942c8c64aa23532bbb740f6cde0496a39edcb",
-  "notes": "v1.1.3：拖动更跟手，抛掷动画更可爱。",
+  "versionCode": 6,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.1.4/whale-pet-v1.1.4.apk",
+  "sha256": "f1e2e6c19061e8f7335ef188b8be5a16cb8382285cd46c79ae56fb5ecf3e8398",
+  "notes": "v1.1.4：修复拖动卡顿与错位。",
   "mandatory": false
 }
