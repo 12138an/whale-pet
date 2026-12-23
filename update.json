@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.4.1/whale-pet-v1.4.1.apk",
-  "sha256": "a436bcf8fd4ca93f9cac1bcc8331953003f0184c99ab039029b658365e74390b",
-  "notes": "v1.4.1：她在小屋场景里站得更自然了。",
+  "versionCode": 18,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.5.0/whale-pet-v1.5.apk",
+  "sha256": "373292a6561a1b94eb73d25cbe69262dd32c72688414408106994307e83653d6",
+  "notes": "v1.5：小鲸鱼会说话了，云端晓晓/晓伊语音，台词实时生成不重复。",
   "mandatory": false
 }
