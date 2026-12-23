@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.1.5/whale-pet-v1.1.5.apk",
-  "sha256": "82a993662ddeaac3b7a18d01c6e27861ae6bc418ffd2686d1c26bd70a3cde7a5",
-  "notes": "v1.1.5：修复拖动时形象消失与卡顿。",
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.1.6/whale-pet-v1.1.6.apk",
+  "sha256": "86fcf52c9e5d1e6e472a3507c6a14fd3c347305e80c3bee8dcd7f25cf758e6ea",
+  "notes": "v1.1.6：重构渲染，修复 OPPO 等机型拖动时形象消失。",
   "mandatory": false
 }
