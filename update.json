@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.2.0/whale-pet-v1.2.apk",
-  "sha256": "b19f2173d52ebc3a14bb445073639ed705ce241738d13e9833d99073090ee2bf",
-  "notes": "v1.2 实用助手版：番茄钟/提醒/快捷面板/小组件/开机自启/换装/表情包分享。",
+  "versionCode": 10,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.2.1/whale-pet-v1.2.1.apk",
+  "sha256": "557a7d2b3a77aa868fdc92ade051015b9fc3e9f2f9e1cc2ea0d18d7efaea5cbd",
+  "notes": "v1.2.1：修复换装配饰错位。",
   "mandatory": false
 }
