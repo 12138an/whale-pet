@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.1.0/whale-pet-v1.1.apk",
+  "sha256": "2efc4cad2e06d3d2a1123d925899c228edb3d5687d753aa58c176823d79ce035",
+  "notes": "v1.1 陪伴养成版：状态/等级/台词升级/贴边半藏/抛掷物理/透明度与捏合缩放/接 Token 小游戏/统计日记/电量反应/自动检查更新。",
+  "mandatory": false
+}
