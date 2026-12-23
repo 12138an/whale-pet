@@ -2,7 +2,7 @@
   "versionCode": 4,
   "versionName": "1.1.2",
   "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.1.2/whale-pet-v1.1.2.apk",
-": "8fed5f3c760157d956091c2a19b9d0b7cd29a8c43fd7c3a6679834d18ee2a9aa",
+  "sha256": "8fed5f3c760157d956091c2a19b9d0b7cd29a8c43fd7c3a6679834d18ee2a9aa",
   "notes": "v1.1.2：优化双指捏合缩放的触屏响应。",
   "mandatory": false
 }
