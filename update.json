@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.3.4",
-  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.3.4/whale-pet-v1.3.4.apk",
-  "sha256": "34e930b6b97eea3ca2de073fa4252b23b351eb1be2abe40c0b45a6d4a7197e51",
-  "notes": "v1.3.4：新图标，女仆装小鲸鱼比耶。",
+  "versionCode": 17,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/12138an/whale-pet/releases/download/v1.4.1/whale-pet-v1.4.1.apk",
+  "sha256": "a436bcf8fd4ca93f9cac1bcc8331953003f0184c99ab039029b658365e74390b",
+  "notes": "v1.4.1：她在小屋场景里站得更自然了。",
   "mandatory": false
 }
